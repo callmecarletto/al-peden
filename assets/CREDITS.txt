@@ -1,0 +1,7 @@
+Stock gratuito (licenza Pexels, uso libero, attribuzione non obbligatoria):
+hero.mp4 / hero-m.mp4 / hero.jpg - Pexels video 4215783 "Rustic cottages in scenic mountain landscape" (baite su prato alpino) https://www.pexels.com/video/4215783/
+erbe.jpg          - Pexels foto 41058757 (cassetta di erbe selvatiche e cipollotti) https://www.pexels.com/photo/41058757/
+porcini.jpg       - Pexels foto 28657389 (due porcini nel bosco) https://www.pexels.com/photo/28657389/
+formaggi.jpg      - Pexels foto 10585043 (selezione di formaggi con noci) https://www.pexels.com/photo/10585043/
+terrazza-sera.jpg - Pexels foto 24032402 (tavolo su terrazza panoramica al crepuscolo) https://www.pexels.com/photo/24032402/
+Le foto reali del locale sono in assets/own/ (vedi SOURCE.txt).
